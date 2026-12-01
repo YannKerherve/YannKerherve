@@ -29,9 +29,12 @@ Finistère ⚓ Le Havre
 # 🚀 Projets phares
 ## 🛥️ Moves counter
 donne le nombre de mouvements par baie (en pontée et en calle) d'un porte conteneur à partir d'un fichier MacS3
+🔗 https://github.com/YannKerherve/MovesCounter
 
 ## 🛥️ WeatherScore (2026 - 2027)
 Choix du meilleur modèle météo disponible
+🔗 https://weatherscore.fr
+
 
 ## 🗺️ Nav Tools – Plugin Windy (2026)
 Affichage de la route et de la position future du bateau en fonction de l'heure sélectionnée sur Windy.
